@@ -8,11 +8,13 @@ This tutorial assumes you already have a GitHub account and at least a small amo
 
 1. To begin creating your demo site, visit https://github.com/cs2261-gt/gba_demo_site
 2. Click "Fork" to create your own copy of the repository.
-    - During the forking process, you can give your copy of the repository a different name from the default, I suggest you pick something better than the default. This will be the end of the URL that GitHub pages will create and host for you.
+    - During the forking process, _you can give your copy of the repository a different name from the default_, I suggest you pick something better than the default. **This will be the end of the URL that GitHub pages will create and host for you.**
+    ![demo_site_preview_forking](https://github.com/user-attachments/assets/87bb6c24-5ad1-42dd-96b9-81a298ee0671)
 
 3. Once your fork is created, you should be on its main repository page.
 4. Now click on the "Settings" button for this new forked repository.
 4. In the settings menu, find "Pages".
+![pages_settings](https://github.com/user-attachments/assets/d79a4b4d-5f75-4e52-9bdb-c06ccc4062ae)
 
 6. Now, in the "Branch" dropdown within the Pages settings, pick "main" then click "Save"
 
