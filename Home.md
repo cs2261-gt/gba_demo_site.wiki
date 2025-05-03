@@ -17,12 +17,14 @@ This tutorial assumes you already have a GitHub account and at least a small amo
 ![pages_settings](https://github.com/user-attachments/assets/d79a4b4d-5f75-4e52-9bdb-c06ccc4062ae)
 
 6. Now, in the "Branch" dropdown within the Pages settings, pick "main" then click "Save"
+![pages_branch_settings](https://github.com/user-attachments/assets/3f06d1e6-6ecd-4856-840b-5ee61bd2b9a3)
 
 7. Wait a minute or two after the settings have been saved, then refresh this same settings/pages page (just click the refresh button in your browser).
 8. You should now see that your cloned site is live with a URL:
+![pages_success](https://github.com/user-attachments/assets/f6ad3165-6a4c-424e-87ae-e700599ad89c)
 
 9. Now you just have to replace the Project.gba with _your_ Project.gba and the Project.png with a 240x160px image you want to use as a preview of your project.
-    - Getting the screenshot is easy, since mGBA can take a screenshot for you (Audio/Video -> Take Screenshot) -- just make sure you rename it exactly "Project.png"
+    - Getting the screenshot is easy, since mGBA can take a screenshot for you (**Audio/Video -> Take Screenshot**) -- just make sure you rename it exactly "Project.png"
     - Uploading your replacement image and Project.gba files are as simple as dragging them onto the homepage for your repository on GitHub. This should upload the files and prepare a commit for you -- all you have to do is click "Commit changes"
 10. After replacing the image and gba file with those for your project, a few minutes later, your site should be updated to show off all your hard work -- congrats!
 11. If you want to modify the HTML / JavaScript to make the site your own from that point, please feel free! With git, you can always go back to a previous state if you mess something up.
