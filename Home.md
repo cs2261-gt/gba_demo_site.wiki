@@ -1,6 +1,7 @@
 # GBA Demo Site Instructions
 ## Purpose
 These instructions allow you to embed your own project on a GitHub pages website, similar to that found on https://gbagt.org/. Your site will look like https://cs2261-gt.github.io/gba_demo_site/ 
+![Uploading demo_site_preview.png…]()
 
 ## Procedure
 This tutorial assumes you already have a GitHub account and at least a small amount of knowledge about how to work with git/GitHub. If that is new to you, I suggest you go through the "Quickstart" section of GitHub's documentation before proceeding: https://docs.github.com/en/get-started 
